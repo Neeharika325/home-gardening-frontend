@@ -1,0 +1,12 @@
+// Using fetch
+fetch('http://localhost:5007/auth/login', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    email: 'gardenuser01@gmail.com',
+    password: 'Garden@1234'
+  })
+})
+.then(res => res.json())
+.then(data => console.log(data))
+.catch(err => console.error(err));
